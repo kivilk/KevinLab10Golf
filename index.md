@@ -15,7 +15,7 @@ Golf is one of my favorite ways to spend my free time. I enjoy improving my skil
 
 ## Explore
 
-[My favorite golf tips](tip.html)
+[My favorite golf tips](tip.md)
 
 [Visit the PGA Tour website](https://www.pgatour.com/)
 
