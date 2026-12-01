@@ -8,4 +8,7 @@
 4. Bring extra golf balls
 
 
-[Return to homepage](index.html)
+![Golf equipment](./golf.png)
+
+
+[Return to homepage](index.md)
